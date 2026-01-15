@@ -1,0 +1,37 @@
+Remaining Shelf Life Estimation of Fresh Fruits and Vegetables During Transportation
+
+
+IEEE Transaction on Machine Learning,Volume:11,Issue Date:30.January.2023
+
+
+Remaining shelf life, fresh fruits and vegetables, IoT, food supply chain, quality monitoring,
+transportation.
+
+
+
+Remaining_Shelf_Life_Estimation
+
+
+remaining_shelf_life_estimation
+
+
+shelf_life_estimation
+
+
+Fid	
+Datesk	
+Item_Name	
+Departure_Date	
+From_Source	
+To_Destination	
+Logistics_Name	
+Temp	
+Oxygen	
+Carbon_Dioxide	
+ethylene	
+damage_due_to_vibration	
+Humidity
+Prediction
+
+
+
